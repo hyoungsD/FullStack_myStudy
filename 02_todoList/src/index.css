@@ -1,0 +1,15 @@
+body{
+  margin: 0;
+  padding: 0;
+  color: #312e2e;
+}
+
+.wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: #e9eced;
+  box-sizing: border-box;
+}

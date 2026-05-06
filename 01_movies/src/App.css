@@ -1,0 +1,13 @@
+.movie-card-wrap{
+  display: flex;
+  gap: 2rem;
+}
+
+.movie-card{
+  width: 200px;
+  border: 1px solid #eaeaea;
+}
+
+.movie-card img{
+  width: 150px;
+}

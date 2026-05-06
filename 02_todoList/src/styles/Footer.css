@@ -1,0 +1,9 @@
+footer{
+  padding: 1rem;
+}
+
+footer .copyright{
+  margin: 0;
+  font-size: .75rem;
+  color: #6a6a6a;
+}

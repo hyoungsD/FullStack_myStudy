@@ -1,0 +1,94 @@
+
+.todo-wrap{
+  flex: 1;
+  width: 100%;
+  max-width: 24rem;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.todo-create{
+  display: flex;
+  gap: 0.5rem;
+  height: 2rem;
+  margin-bottom: 1rem;
+}
+
+.todo-create input{
+  flex: 1;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #e2e3e4;
+  border-radius: 3px;
+}
+.todo-create button{
+  width: 4rem;
+  color: #fff;
+  background-color: #312e2e;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.todo-list{
+  position: relative;
+  height: calc(100% - 3rem);
+  overflow-y: auto;
+}
+
+.todo-filter{
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  background-color: #e9eced;
+}
+.todo-filter button{
+  padding: .2rem .5rem;
+  font-size: 0.8rem;
+  background-color: transparent;
+  border: none;
+  color: #7a7c7e;
+  cursor: pointer;
+}
+.todo-filter button.active{
+  color: #312e2e;
+}
+
+.todo-filter .total{
+  margin: 0;
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: #7a7c7e;
+}
+
+
+/* todo-item */
+.todo-item{
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  margin: 0.3rem 0;
+  padding: 0.5rem 0.8rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+}
+.todo-item .content-area{
+  flex: 1;
+}
+.todo-item .content{
+  margin: 0;
+}
+.todo-item .date{
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  color: #7a7c7e;
+}
+.todo-item button{
+  padding: 0.3rem 0.5rem;
+  color: #555759;
+  background-color: #e9eced;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+
